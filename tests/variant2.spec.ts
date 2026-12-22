@@ -17,7 +17,7 @@ test('T01 Вход и выход из рабочего пространства'
   await expect(page.getByLabel(/ФИО|имя и фамилия/i)).toBeVisible();
   await expect(page.getByLabel(/группа/i)).toBeVisible();
   await expect(page.getByRole('button', { name: 'Войти в магазин', exact: true })).toBeVisible();
-  await expect(page.getByRole('heading', { level: 2 })).toHaveText('Учебная ошибка');
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText('Добро пожаловать');
 });
 
 test('T02 Электроника в порядке возрастания цены', async ({ page }) => {
