@@ -1,0 +1,14 @@
+node_modules/
+playwright-report/
+test-results/
+junit.xml
+tests-list.txt
+.env
+.env.*
+playwright/.auth/
+results.json
+runs/
+local-results/
+run-local.cmd
+run-b-local.cmd
+run-local.ps1
